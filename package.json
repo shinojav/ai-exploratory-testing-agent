@@ -1,0 +1,28 @@
+{
+  "name": "ai-exploratory-testing-agent",
+  "version": "1.0.0",
+  "description": "Open-source AI exploratory testing agent: explores web apps with a local LLM and Playwright, verifies defects, and writes bug reports.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "agent": "tsx src/agent.ts",
+    "verify": "tsx src/verify.ts",
+    "report": "tsx src/report.ts",
+    "eval": "tsx src/eval.ts",
+    "demo-app": "node examples/bug-app/server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "exceljs": "^1.7.0",
+    "playwright": "^1.66.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}

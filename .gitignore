@@ -1,0 +1,9 @@
+node_modules/
+output*/
+auth*.json
+config.json
+configs/private-*.json
+eval-history.json
+shot.png
+.env
+*.log

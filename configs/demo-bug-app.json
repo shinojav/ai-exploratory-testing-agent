@@ -1,0 +1,27 @@
+{
+  "startUrl": "http://localhost:4000",
+  "allowedDomain": "localhost",
+  "mission": "Explore the demo shop. Try every button, form and link and look for anything that breaks.",
+  "forbiddenWords": [],
+  "maxSteps": 20,
+  "maxMinutes": 10,
+  "model": "qwen2.5:7b",
+  "priorities": [
+    { "area": "orders", "keywords": ["order"], "weight": "high" },
+    { "area": "coupon", "keywords": ["coupon"], "weight": "medium" }
+  ],
+  "charters": [
+    {
+      "name": "navigation-sweep",
+      "instructions": "Use every button and every link at least once before repeating anything. After using something, move on to an element that has not been tried yet."
+    },
+    {
+      "name": "forms-boundaries",
+      "instructions": "Focus on text fields and the buttons that submit them. Try each field with: an empty value, a very long text of about 200 characters, special characters like <>&\"', and only spaces. Submit after each attempt."
+    },
+    {
+      "name": "priority-first",
+      "instructions": "Start with the elements marked HIGH, then MEDIUM, then everything else. Try each priority element several times with different inputs where possible."
+    }
+  ]
+}

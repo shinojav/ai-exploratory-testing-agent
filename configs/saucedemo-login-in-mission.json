@@ -1,0 +1,20 @@
+{
+  "startUrl": "https://www.saucedemo.com/",
+  "allowedDomain": "saucedemo.com",
+  "mission": "STEP A, only while the page shows a Username field: click the Username field and fill it with standard_user, then fill the Password field with secret_sauce, then click the Login button. STEP B, once you can see products: explore the shop as a customer. Browse products, sort the list, add and remove items in the cart, and go through checkout with test details. Look for anything that breaks or behaves wrongly.",
+  "forbiddenWords": ["logout", "reset app state"],
+  "maxSteps": 30,
+  "maxMinutes": 10,
+  "model": "qwen2.5:7b",
+  "priorities": [
+    { "area": "cart", "keywords": ["cart", "add to cart", "remove"], "weight": "high" },
+    { "area": "checkout", "keywords": ["checkout", "continue", "finish"], "weight": "high" },
+    { "area": "sorting", "keywords": ["sort", "price"], "weight": "medium" }
+  ],
+  "charters": [
+    {
+      "name": "checkout-flow",
+      "instructions": "After logging in, add an item to the cart, open the cart, and go through checkout. In each checkout field try an empty value, a very long text of about 200 characters, and special characters like <>&\"'."
+    }
+  ]
+}

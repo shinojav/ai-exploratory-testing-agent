@@ -1,0 +1,9 @@
+{
+  "startUrl": "https://demo.playwright.dev/todomvc",
+  "allowedDomain": "playwright.dev",
+  "mission": "Explore the to-do app. Add items, complete them, try empty and unusual input, and look for anything that behaves wrongly.",
+  "forbiddenWords": ["delete", "logout", "log out", "sign out", "pay", "purchase"],
+  "maxSteps": 15,
+  "maxMinutes": 5,
+  "model": "qwen2.5:7b"
+}
